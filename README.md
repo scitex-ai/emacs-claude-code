@@ -6,6 +6,10 @@
 
 # Emacs Claude Code
 
+<p align="center">
+  <a href="https://scitex.ai"><img src="https://raw.githubusercontent.com/scitex-ai/.github/7dcc33cc93d44983710e5e3b19a73853766c2483/profile/assets/scitex-icon.png" alt="SciTeX" width="80"></a>
+</p>
+
 Emacs interface for Claude Code and Codex CLI with intelligent auto-response and enhanced vterm integration.
 
 Supports both **Claude Code** (`❯` prompt) and **Codex** (`›` prompt) out of the box.
